@@ -1,0 +1,6 @@
+## Interface: 30300
+## Title: PartyItemCount
+## Notes: Shows party members' counts of hovered item via tooltip + addon-comm.
+## Author: Ashi-Ryu
+## Version: 1.1
+PartyItemCount.lua
